@@ -9,6 +9,12 @@ def carica_dati(percorso_file):
     return df
 
 
+def carica_piu_file(percorsi):
+    """Legge più file Excel e li unisce in un unico DataFrame."""
+    pezzi = [carica_dati(p) for p in percorsi]
+    return pd.concat(pezzi, ignore_index=True)
+
+
 def fatturato_totale(df):
     return df["Totale"].sum()
 

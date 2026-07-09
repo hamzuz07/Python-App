@@ -1,0 +1,10 @@
+# File generati automaticamente
+output/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Ambienti virtuali
+venv/
+.venv/
